@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Chore Rewards</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    background: #222;
+    color: white;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    margin: 15px auto;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px gray;
+}
+
+button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+img {
+    width: 250px;
+    border-radius: 10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>💰 Chore Rewards</h1>
+
+
+<h2>🧹 Chores</h2>
+
+
+<div class="card">
+<h3>Washing Up</h3>
+<p>£5</p>
+<button onclick="redeem('Washing Up')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning My Room</h3>
+<p>£5</p>
+<button onclick="redeem('Cleaning My Room')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning Under The Bed</h3>
+<p>£25</p>
+<button onclick="redeem('Cleaning Under The Bed')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Cleaning The Bathroom</h3>
+<p>£15</p>
+<button onclick="redeem('Cleaning The Bathroom')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Feed Cat + Clean Litter (1 Week)</h3>
+<p>£7</p>
+<button onclick="redeem('Cat Litter')">Redeem</button>
+</div>
+
+
+
+<h2>🏃 Activities</h2>
+
+
+<div class="card">
+<h3>Treadmill (1 Hour)</h3>
+<p>£3</p>
+<button onclick="redeem('Treadmill')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Outside Walk</h3>
+<p>£3</p>
+<button onclick="redeem('Outside Walk')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>5k+ Steps Around Lake</h3>
+<p>£3</p>
+<button onclick="redeem('5k Steps Around Lake')">Redeem</button>
+</div>
+
+
+<div class="card">
+<h3>Lifting Weights (5 Days)</h3>
+<p>£10</p>
+<button onclick="redeem('Weight Training')">Redeem</button>
+</div>
+
+
+
+<h2>📸 Proof Gallery</h2>
+
+<div id="gallery">
+<p>No proofs submitted yet</p>
+</div>
+
+
+
+<script>
+
+function redeem(activity){
+
+let proof = prompt("Paste proof image link for: " + activity);
+
+if(proof){
+
+let gallery = document.getElementById("gallery");
+
+gallery.innerHTML += `
+<div class="card">
+<h3>${activity}</h3>
+<img src="${proof}">
+</div>
+`;
+
+}
+
+}
+
+</script>
+
+
+</body>
+</html>
